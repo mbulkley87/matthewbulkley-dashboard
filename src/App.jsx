@@ -87,8 +87,8 @@ const GAMES = [
     accent: '#2e7d4f',
   },
   {
-    name: 'Warmer',
-    description: 'Guess the hidden word - every guess tells you how close you are in meaning.',
+    name: 'Words on Fire',
+    description: 'Follow the heat and find the hidden word - every guess shows how close you are in meaning.',
     href: 'https://warmer.matthewbulkley.com',
     icon: '🔥',
     accent: '#ff6b35',

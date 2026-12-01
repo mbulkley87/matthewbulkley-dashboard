@@ -8,7 +8,7 @@ const BOARDS = [
   { game: 'battleship', name: 'Battleship', icon: '🚢', accent: '#4fd1c5' },
   { game: 'splitcontrol', name: 'Split Control', icon: '🔌', accent: '#e67e3a' },
   { game: 'towerdefense', name: 'Tower Defense', icon: '🏹', accent: '#f59e0b' },
-  { game: 'warmer', name: 'Warmer', icon: '🔥', accent: '#ff6b35' },
+  { game: 'warmer', name: 'Words on Fire', icon: '🔥', accent: '#ff6b35' },
 ]
 
 function MiniLeaderboard({ board }) {
