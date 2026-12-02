@@ -89,7 +89,7 @@ const GAMES = [
   {
     name: 'Words on Fire',
     description: 'Follow the heat and find the hidden word - every guess shows how close you are in meaning.',
-    href: 'https://warmer.matthewbulkley.com',
+    href: 'https://wordsonfire.matthewbulkley.com',
     icon: '🔥',
     accent: '#ff6b35',
   },
