@@ -44,7 +44,7 @@ function useAccount() {
     let cancelled = false
     fetchCurrentUser(session.token)
       .then((user) => {
-        if (!cancelled) setSession((current) => (current ? { ...current, username: user.username } : current))
+        if (!cancelled) setSession((current) => (current ? { ...current, username: user.username, role: user.role } : current))
       })
       .catch(() => {
         if (!cancelled) {
@@ -60,7 +60,7 @@ function useAccount() {
   }, [session?.token])
 
   function applySession(result) {
-    const next = { token: result.token, userId: result.userId, username: result.username }
+    const next = { token: result.token, userId: result.userId, username: result.username, role: result.role }
     setSession(next)
     writeStoredSession(next)
     return next
@@ -80,6 +80,7 @@ function useAccount() {
     isChecking: checking,
     username: session?.username ?? null,
     token: session?.token ?? null,
+    isAdmin: session?.role === 'ADMIN',
     loginGuest,
     registerPassword,
     loginPassword,
