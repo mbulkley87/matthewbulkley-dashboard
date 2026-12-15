@@ -103,6 +103,14 @@ const GAMES = [
     icon: '🔥',
     accent: '#ff6b35',
   },
+  {
+    gameKey: 'rummikub',
+    name: 'Rummikub',
+    description: '2-6 player tile table - meld 30+ to get on the board, then race to play every tile.',
+    href: 'https://rummikub.matthewbulkley.com',
+    icon: '🀄',
+    accent: '#d9a441',
+  },
 ]
 
 function SiteCard({ site }) {
