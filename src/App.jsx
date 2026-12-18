@@ -111,6 +111,14 @@ const GAMES = [
     icon: '🀄',
     accent: '#d9a441',
   },
+  {
+    gameKey: 'bingo',
+    name: 'Bingo',
+    description: '1-20 player bingo room - up to 4 cards each, Normal/Double/Blackout/4 Corners.',
+    href: 'https://bingo.matthewbulkley.com',
+    icon: '🅱️',
+    accent: '#c58bff',
+  },
 ]
 
 function SiteCard({ site }) {

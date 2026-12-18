@@ -10,6 +10,7 @@ const BOARDS = [
   { game: 'towerdefense', name: 'Tower Defense', icon: '🏹', accent: '#f59e0b' },
   { game: 'warmer', name: 'Words on Fire', icon: '🔥', accent: '#ff6b35' },
   { game: 'rummikub', name: 'Rummikub', icon: '🀄', accent: '#d9a441' },
+  { game: 'bingo', name: 'Bingo', icon: '🅱️', accent: '#c58bff' },
 ]
 
 function MiniLeaderboard({ board }) {
